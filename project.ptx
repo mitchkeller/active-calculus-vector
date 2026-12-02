@@ -49,7 +49,7 @@
             format="pdf" 
             source="main.ptx" 
             publication="publication-workbook.ptx" 
-            output-filename="acm-solutions.pdf"
+            output-filename="acm-activity-workbook.pdf"
             xsl="acm-activity-workbook.xsl" 
             latex-engine="xelatex" />
     <target name="workbook-latex" 
