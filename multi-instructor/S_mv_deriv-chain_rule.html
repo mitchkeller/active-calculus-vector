@@ -48,8 +48,8 @@ lang: "en-US",
 <meta name="twitter:description" content="Active Calculus - Multivariable supports an active learning approach to a course involving multivariable and vector calculus. Every section of Active Calculus - Multivariable offers preview activities designed around preparing users for new topics; multiple activities in each section that can be used either in- or out-of-classtime; interactive WeBWorK exercises; other exercises and tasks that foster students' practice of skills and deeper investigation of conceptual material; opportunities for students to refine their effective communication of geometric and algebraic perspectives. The text makes frequent use of interactive three-dimensional graphics embedded in the text to help students with visualizing. This text is free and open-source, available in HTML, PDF, and print formats (2nd edition will be available by January 2028). Ancillary materials for instructors are also available.">
 <meta property="og:description" content="Active Calculus - Multivariable supports an active learning approach to a course involving multivariable and vector calculus. Every section of Active Calculus - Multivariable offers preview activities designed around preparing users for new topics; multiple activities in each section that can be used either in- or out-of-classtime; interactive WeBWorK exercises; other exercises and tasks that foster students' practice of skills and deeper investigation of conceptual material; opportunities for students to refine their effective communication of geometric and algebraic perspectives. The text makes frequent use of interactive three-dimensional graphics embedded in the text to help students with visualizing. This text is free and open-source, available in HTML, PDF, and print formats (2nd edition will be available by January 2028). Ancillary materials for instructors are also available.">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
-<!--** Runestone components to run locally in reader's browser **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -60,24 +60,13 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
-eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
-eBookConfig.readings = null;
-eBookConfig.activities = null;
-eBookConfig.downloadsEnabled = false;
-eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
-eBookConfig.build_info = "";
-eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.4';
-eBookConfig.jobehost = '';
-eBookConfig.proxyuri_runs = '';
-eBookConfig.proxyuri_files = '';
-eBookConfig.enable_chatcodes =  false;
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/coordinator.js" data-iframe-selector="iframe[data-doenet-coordinate]" data-max-live-viewers="3" data-max-concurrent-boots="2" data-shared-core-workers="true"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="_static/pretext/js/dist/pretext-webwork.js"></script><script src="https://webwork.runestone.academy/webwork2_files/node_modules/iframe-resizer/js/iframeResizer.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/components/prism-core.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/plugins/autoloader/prism-autoloader.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/plugins/line-numbers/prism-line-numbers.min.js" integrity="sha512-dubtf8xMHSQlExGRQ5R7toxHLgSDZ0K7AunqPWHXmJQ8XyVIG19S1T95gBxlAeGOK02P4Da2RTnQz0Za0H0ebQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/plugins/line-highlight/prism-line-highlight.min.js" integrity="sha512-93uCmm0q+qO5Lb1huDqr7tywS8A2TFA+1/WHvyiWaK6/pvsFl6USnILagntBx8JnVbQH5s3n0vQZY6xNthNfKA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="https://cdn.geogebra.org/apps/deployggb.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -779,11 +768,11 @@ let ggbParams = {
 \frac{dP}{dt} = P'(x(t))x'(t)\text{.}
 \end{equation*}
 </div>
-<div class="para">However, this form of the chain rule is only useful when we have algebraic expressions for <span class="process-math">\(P(x)\)</span> and <span class="process-math">\(x(t)\text{.}\)</span> It may be that we know about the rate of change of <span class="process-math">\(P\)</span> with respect to <span class="process-math">\(x\)</span> at a specific value <span class="process-math">\(x_0\)</span> and the rate of change of <span class="process-math">\(x\)</span> with respect to <span class="process-math">\(t\)</span> at a specific value <span class="process-math">\(t_0\)</span> for which we have <span class="process-math">\(x(t_0)=x_0\text{.}\)</span> Using the language of differentials and local linearity we can express these changes as follows.  For a small change in <span class="process-math">\(x\text{,}\)</span> the change in the price of the product is approximately proportional to the change in <span class="process-math">\(x\text{:}\)</span>
+<div class="para">However, this form of the chain rule is only useful when we have algebraic expressions for <span class="process-math">\(P(x)\)</span> and <span class="process-math">\(x(t)\text{.}\)</span> It may be that we know about the rate of change of <span class="process-math">\(P\)</span> with respect to <span class="process-math">\(x\)</span> at a specific value <span class="process-math">\(x_0\)</span> and the rate of change of <span class="process-math">\(x\)</span> with respect to <span class="process-math">\(t\)</span> at a specific value <span class="process-math">\(t_0\)</span> for which we have <span class="process-math">\(x(t_0)=x_0\text{.}\)</span> Using the language of differentials and local linearity we can express these changes as follows. For a small change in <span class="process-math">\(x\text{,}\)</span> the change in the price of the product is approximately proportional to the change in <span class="process-math">\(x\text{:}\)</span>
 </div>
 <div class="displaymath process-math" id="S_mv_deriv-chain_rule-4-3-16">
 \begin{equation*}
-dP = \frac{dP}{dx}\restrict{x=x_0}{} dx  \text{,}
+dP = \frac{dP}{dx}\restrict{x=x_0}{} dx\text{,}
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(\frac{dP}{dx}\restrict{x=x_0}{}\)</span> denotes the instantaneous rate of change in the product price per unit of labor cost at <span class="process-math">\(x=x_0\text{.}\)</span> Similarly, a small change in the value of <span class="process-math">\(t\)</span> will also cause a proportional change in the value of <span class="process-math">\(x\text{:}\)</span>
@@ -872,7 +861,7 @@ L(x,y)=P(a,b)+P_x(a,b)(x-a)+P_y(a,b)(y-b)
 </div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/dLinear.html" id="PA-chain-t4-1-1-6">
 \begin{equation*}
-P_x(a,b)\qquad \qquad P_y(a,b) \qquad \qquad \frac{dx}{dt} \qquad \qquad \frac{dy}{dt}  
+P_x(a,b)\qquad \qquad P_y(a,b) \qquad \qquad \frac{dx}{dt} \qquad \qquad \frac{dy}{dt}
 \end{equation*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#PA-chain-t4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -960,10 +949,10 @@ dz = \frac{\partial z}{\partial x}\frac{dx}{dt}~dt
 </div>
 <article class="task exercise-like" id="act-mv_deriv-chain_rule-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para logical" id="act-mv_deriv-chain_rule-2-1-1">
-<div class="para">Suppose <span class="process-math">\(z(x,y) = x^2+xy^3\text{.}\)</span>  In addition, suppose that <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are restricted to points that move around the plane by following a circle of radius <span class="process-math">\(2\)</span> centered at the origin that is parameterized by</div>
+<div class="para">Suppose <span class="process-math">\(z(x,y) = x^2+xy^3\text{.}\)</span> In addition, suppose that <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are restricted to points that move around the plane by following a circle of radius <span class="process-math">\(2\)</span> centered at the origin that is parameterized by</div>
 <div class="displaymath process-math" id="act-mv_deriv-chain_rule-2-1-1-5">
 \begin{equation*}
-x(t) = 2\cos(t), \  \mbox{ and } \  y(t) = 2\sin(t) \text{.}
+x(t) = 2\cos(t), \  \mbox{ and } \  y(t) = 2\sin(t)\text{.}
 \end{equation*}
 </div>
 <ol class="lower-roman" style="list-style: ptx-marker-4;" id="act-mv_deriv-chain_rule-2-1-1-6">
@@ -993,18 +982,18 @@ x(t) = 2\cos(t), \  \mbox{ and } \  y(t) = 2\sin(t) \text{.}
 <div class="para">Suppose that the temperature on a metal plate is given by the function <span class="process-math">\(T\)</span> with</div>
 <div class="displaymath process-math" id="act-mv_deriv-chain_rule-3-1-1-2">
 \begin{equation*}
-T(x,y) = 100-(x^2 + 4y^2)  
+T(x,y) = 100-(x^2 + 4y^2)
 \end{equation*}
 </div>
 <div class="para">where the temperature is measured in degrees Fahrenheit and <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are each measured in feet.</div>
 <ol class="lower-roman" style="list-style: ptx-marker-4;" id="act-mv_deriv-chain_rule-3-1-1-5">
 <li id="act-mv_deriv-chain_rule-3-1-1-5-1">
-<div class="para" id="act-mv_deriv-chain_rule-3-1-1-5-1-1">Find <span class="process-math">\(T_x\)</span> and <span class="process-math">\(T_y\text{.}\)</span>  What are the units on these partial derivatives?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-mv_deriv-chain_rule-3-1-1-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="act-mv_deriv-chain_rule-3-1-1-5-1-1">Find <span class="process-math">\(T_x\)</span> and <span class="process-math">\(T_y\text{.}\)</span> What are the units on these partial derivatives?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-mv_deriv-chain_rule-3-1-1-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#act-mv_deriv-chain_rule-3-1-1-5-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
 </li>
 <li id="act-mv_deriv-chain_rule-3-1-1-5-2">
-<div class="para" id="act-mv_deriv-chain_rule-3-1-1-5-2-1">Suppose an ant is walking along the <span class="process-math">\(x\)</span>-axis at the rate of 2 feet per minute toward the origin.  When the ant is at the point <span class="process-math">\((2,0)\text{,}\)</span> what is the instantaneous rate of change in the temperature <span class="process-math">\(dT/dt\)</span> that the ant experiences. Include units on your response.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-mv_deriv-chain_rule-3-1-1-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="act-mv_deriv-chain_rule-3-1-1-5-2-1">Suppose an ant is walking along the <span class="process-math">\(x\)</span>-axis at the rate of 2 feet per minute toward the origin. When the ant is at the point <span class="process-math">\((2,0)\text{,}\)</span> what is the instantaneous rate of change in the temperature <span class="process-math">\(dT/dt\)</span> that the ant experiences. Include units on your response.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-mv_deriv-chain_rule-3-1-1-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#act-mv_deriv-chain_rule-3-1-1-5-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
 </li>
@@ -1020,7 +1009,7 @@ T(x,y) = 100-(x^2 + 4y^2)
 <div class="autopermalink" aria-hidden="true" data-description="part 11.7.2.b"><a tabindex="-1" href="#act-mv_deriv-chain_rule-3" title="Copy heading and permalink for part 11.7.2.b" aria-label="Copy heading and permalink for part 11.7.2.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="act-mv_deriv-chain_rule-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="act-mv_deriv-chain_rule-4-1-1">Suppose that you are walking along a surface whose elevation is given by a function <span class="process-math">\(f\text{.}\)</span> Some contours of <span class="process-math">\(f\)</span> are as shown in the image below. Furthermore, suppose that if you consider how your location corresponds to points in the <span class="process-math">\(xy\)</span>-plane, you know that when you pass the point <span class="process-math">\((2,1)\text{,}\)</span> your velocity vector is <span class="process-math">\(\vecv=\langle -1,2\rangle\text{.}\)</span>  Estimate the rate of change <span class="process-math">\(df/dt\)</span> when you pass through <span class="process-math">\((2,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-mv_deriv-chain_rule-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="act-mv_deriv-chain_rule-4-1-1">Suppose that you are walking along a surface whose elevation is given by a function <span class="process-math">\(f\text{.}\)</span> Some contours of <span class="process-math">\(f\)</span> are as shown in the image below. Furthermore, suppose that if you consider how your location corresponds to points in the <span class="process-math">\(xy\)</span>-plane, you know that when you pass the point <span class="process-math">\((2,1)\text{,}\)</span> your velocity vector is <span class="process-math">\(\vecv=\langle -1,2\rangle\text{.}\)</span> Estimate the rate of change <span class="process-math">\(df/dt\)</span> when you pass through <span class="process-math">\((2,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-mv_deriv-chain_rule-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> <div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;">
 <img src="external/fig_10_3_activity_contour.svg" role="img" class="contained" alt="described in detail following the image" aria-describedby="act-mv_deriv-chain_rule-4-1-2-description"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="act-mv_deriv-chain_rule-4-1-2-description" style="width: 160%; margin-left: -30%;">
 <div class="para" id="act-mv_deriv-chain_rule-4-1-2-1-1">A two dimensional plot with the horizontal coordinate labeled <span class="process-math">\(x\)</span> going from -1 to 5 and the vertical coordinate labeled <span class="process-math">\(y\)</span> going from -1 to 5. A point is highlighted at (2,1) and five curves are drawn in blue. These curves do not intersect each other and all move from the from the lower left of the region to the upper right. These curves are labeled 1 through 5 from top to bottom. The curve labeled 3 goes through the highlighted point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-mv_deriv-chain_rule-4-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1053,13 +1042,13 @@ dC = \frac{\partial C}{\partial p} dp + \frac{\partial C}{\partial q} dq + \frac
 <div class="para">We can look at how this change in <span class="process-math">\(C\)</span> depends on either <span class="process-math">\(s\)</span> or <span class="process-math">\(t\)</span> considering the differentials <span class="process-math">\(dC\text{,}\)</span> <span class="process-math">\(dp\text{,}\)</span> <span class="process-math">\(dq\text{,}\)</span> and <span class="process-math">\(dL\)</span> via the appropriate partial derivatives with respect to <span class="process-math">\(s\)</span> or <span class="process-math">\(t\text{.}\)</span> In particular, we have</div>
 <div class="displaymath process-math" id="S_mv_deriv-chain_rule-5-11-3-10">
 \begin{equation*}
-\frac{\partial C}{\partial s} = \frac{\partial C}{\partial p} \frac{\partial p}{\partial s} + \frac{\partial C}{\partial q} \frac{\partial q}{\partial s} + \frac{\partial C}{\partial L} \frac{\partial L}{\partial s} 
+\frac{\partial C}{\partial s} = \frac{\partial C}{\partial p} \frac{\partial p}{\partial s} + \frac{\partial C}{\partial q} \frac{\partial q}{\partial s} + \frac{\partial C}{\partial L} \frac{\partial L}{\partial s}
 \end{equation*}
 </div>
 <div class="para">and</div>
 <div class="displaymath process-math" id="S_mv_deriv-chain_rule-5-11-3-11">
 \begin{equation*}
-\frac{\partial C}{\partial t} = \frac{\partial C}{\partial p} \frac{\partial p}{\partial t} + \frac{\partial C}{\partial q} \frac{\partial q}{\partial t} + \frac{\partial C}{\partial L} \frac{\partial L}{\partial t} \text{.}
+\frac{\partial C}{\partial t} = \frac{\partial C}{\partial p} \frac{\partial p}{\partial t} + \frac{\partial C}{\partial q} \frac{\partial q}{\partial t} + \frac{\partial C}{\partial L} \frac{\partial L}{\partial t}\text{.}
 \end{equation*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S_mv_deriv-chain_rule-5-11-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1076,7 +1065,7 @@ dC = \frac{\partial C}{\partial p} dp + \frac{\partial C}{\partial q} dq + \frac
 <ul class="disc" id="S_mv_deriv-chain_rule-6-1">
 <li id="S_mv_deriv-chain_rule-6-1-1">
 <div class="para logical" id="S_mv_deriv-chain_rule-6-1-1-1">
-<div class="para">The Chain Rule is a tool for differentiating composite functions.  In its simplest form, it says that if <span class="process-math">\(f(x,y)\)</span> is a function of two variables and <span class="process-math">\(x(t)\)</span> and <span class="process-math">\(y(t)\)</span> depend on <span class="process-math">\(t\text{,}\)</span> then</div>
+<div class="para">The Chain Rule is a tool for differentiating composite functions. In its simplest form, it says that if <span class="process-math">\(f(x,y)\)</span> is a function of two variables and <span class="process-math">\(x(t)\)</span> and <span class="process-math">\(y(t)\)</span> depend on <span class="process-math">\(t\text{,}\)</span> then</div>
 <div class="displaymath process-math" id="S_mv_deriv-chain_rule-6-1-1-1-5">
 \begin{equation*}
 \frac{df}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt}.
@@ -1091,13 +1080,13 @@ dC = \frac{\partial C}{\partial p} dp + \frac{\partial C}{\partial q} dq + \frac
 <div class="para">The Chain Rule generalizes to functions of more than two variables and functions with more than one independent variable. If <span class="process-math">\(g(x,y,z)\)</span> is a function of three variables and each of <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\text{,}\)</span> and <span class="process-math">\(z\)</span> depend on <span class="process-math">\(s\)</span> and <span class="process-math">\(t\text{,}\)</span> then</div>
 <div class="displaymath process-math" id="S_mv_deriv-chain_rule-6-1-2-1-7">
 \begin{equation*}
-\frac{\partial g}{\partial s} = \frac{\partial g}{\partial x} \frac{\partial x}{\partial s} + \frac{\partial g}{\partial y} \frac{\partial y}{\partial s} + \frac{\partial g}{\partial z} \frac{\partial a}{\partial s} 
+\frac{\partial g}{\partial s} = \frac{\partial g}{\partial x} \frac{\partial x}{\partial s} + \frac{\partial g}{\partial y} \frac{\partial y}{\partial s} + \frac{\partial g}{\partial z} \frac{\partial a}{\partial s}
 \end{equation*}
 </div>
 <div class="para">and</div>
 <div class="displaymath process-math" id="S_mv_deriv-chain_rule-6-1-2-1-8">
 \begin{equation*}
-\frac{\partial g}{\partial t} = \frac{\partial g}{\partial x} \frac{\partial x}{\partial t} + \frac{\partial g}{\partial y} \frac{\partial y}{\partial t} + \frac{\partial g}{\partial z} \frac{\partial z}{\partial t} 
+\frac{\partial g}{\partial t} = \frac{\partial g}{\partial x} \frac{\partial x}{\partial t} + \frac{\partial g}{\partial y} \frac{\partial y}{\partial t} + \frac{\partial g}{\partial z} \frac{\partial z}{\partial t}
 \end{equation*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S_mv_deriv-chain_rule-6-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1523,7 +1512,7 @@ T(x,y) = 100-(x^2 + 4y^2),
 <div class="autopermalink" aria-hidden="true" data-description="part 11.7.3.15.b"><a tabindex="-1" href="#S_mv_deriv-chain_rule-7-18-3" title="Copy heading and permalink for part 11.7.3.15.b" aria-label="Copy heading and permalink for part 11.7.3.15.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="S_mv_deriv-chain_rule-7-18-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="S_mv_deriv-chain_rule-7-18-4-1-1">Determine the instantaneous rate of change in temperature with respect to <span class="process-math">\(t\)</span> that the ant is experiencing at the moment it is halfway from <span class="process-math">\((1,4)\)</span> to <span class="process-math">\((5,6)\text{,}\)</span> using your parametric equations for <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{.}\)</span>  Include units on your answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S_mv_deriv-chain_rule-7-18-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="S_mv_deriv-chain_rule-7-18-4-1-1">Determine the instantaneous rate of change in temperature with respect to <span class="process-math">\(t\)</span> that the ant is experiencing at the moment it is halfway from <span class="process-math">\((1,4)\)</span> to <span class="process-math">\((5,6)\text{,}\)</span> using your parametric equations for <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{.}\)</span> Include units on your answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S_mv_deriv-chain_rule-7-18-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="part 11.7.3.15.c"><a tabindex="-1" href="#S_mv_deriv-chain_rule-7-18-4" title="Copy heading and permalink for part 11.7.3.15.c" aria-label="Copy heading and permalink for part 11.7.3.15.c">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 11.7.3.15"><a tabindex="-1" href="#S_mv_deriv-chain_rule-7-18" title="Copy heading and permalink for Exercise 11.7.3.15" aria-label="Copy heading and permalink for Exercise 11.7.3.15">🔗</a></div>

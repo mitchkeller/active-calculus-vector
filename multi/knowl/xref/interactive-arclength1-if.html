@@ -32,16 +32,8 @@ isReact: false,
 htmlPresentation: false,
 lang: "en-US",
 });
-</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script>sagecell.makeSagecell({
-  "inputLocation": ".sage-interact",
-  "autoeval": true,
-  "hide": [
-    "editor",
-    "evalButton",
-    "permalink"
-  ]
-});
-</script><link rel="stylesheet" type="text/css" href="https://sagecell.sagemath.org/static/sagecell_embed.css">
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/style.css">
+<script onload="onLoad()" type="module" src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/doenet-standalone.js"></script><script>function onLoad() {window.renderDoenetViewerToContainer(document.querySelector(".doenetml-applet"))}</script>
 </head>
 <body class="ptx-content ignore-math" id="acmulti">
 <div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\vv}{\overrightarrow}
@@ -91,23 +83,43 @@ lang: "en-US",
 \definecolor{fillinmathshade}{gray}{0.9}
 \newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
 \)</span></div>
-<div style="aspect-ratio: 1.333333333333333;"><pre class="ptx-sagecell sage-interact"><script type="text/x-sage">@interact
-def arclengthdemo(n=slider(1,25,1,default=1,label="Number of Segments")):
-    tpoints=[4-3.5*i/n for i in range(n+1)]
-    r1(t)=((t^2/15+2)*cos(t),(1.5-t/12)*sin(t))
-    plot3=parametric_plot(r1(t),(t,0.5,4),aspect_ratio=1,color='black',thickness=2,axes=False)
-    plot3+=text("$P$",r1(4.1),color="black",fontsize=20)
-    plot3+=text("$Q$",r1(0.4),color="black",fontsize=20)
-    dist=0
-    for i in range(len(tpoints)):
-      position=r1(tpoints[i])
-      plot3+=point([position],color='black',size=50)
-      if(i!=0):
-        plot3+=line([position,oldposition],color="blue")
-        dist+=norm(position-oldposition)
-      oldposition=position
-    plot3+=text("The approximate arc length is "+str(dist.n(digits=5)),(0.5,-0.5),color="black",fontsize=10)    
-    show(plot3)
-</script></pre></div>
+<div style="aspect-ratio: ;"><div class="doenetml-applet" data-doenet-add-virtual-keyboard="false" data-doenet-send-resize-events="true">
+<div class="doenetml-loading" style="text-align:center">
+<p><img src="https://www.doenet.org/Doenet_Logo_Frontpage.png"></p>
+<p>Waiting on the page to load...</p>
+</div>
+<script type="text/doenetml"><setup>
+  <function name="r" variable="t" symbolic="false">((t^2/15+2)*cos(t),(1.5-t/12)*sin(t))</function>
+  <number name="arclength" displayDecimals="5">$segs.length</number>
+</setup>
+
+<sideBySide widths="70% 20%">
+  <div>
+    <slider name="n" from="1" to="25" step="1" initialValue="1" width="350px" showTicks="false"><label>Number of segments</label></slider>
+  </div>
+  <div>
+    <callAction actionName="toggleAnimation" target="$countUp"><label>Start/Stop</label></callAction>
+  </div>
+</sideBySide>
+
+<animateFromSequence name="countUp" target="$n" from="1" to="25" step="1" animationOn="true" animationInterval="30"/>
+
+<graph size="large" xMin="-3.2" xMax="2.5" yMin="-1.5" yMax="2" displayXAxis="false" displayYAxis="false" identicalAxisScales fixAxes>
+  <shortDescription>a curve and a changing number of line segments approximating the curve, along with the total length of the segments</shortDescription>
+
+  <curve variable="t" parMin="0.5" parMax="4" styleNumber="5" lineWidth="3" fixed>$r</curve>
+  <label anchor="$$r(.35)" maskLabel="true" fixed><m>{\LARGE Q}</m></label>
+  <label anchor="$$r(4.13)" maskLabel="true" fixed><m>{\LARGE P}</m></label>
+
+  <repeatForSequence name="pts" from="0" to="$n" valueName="k">
+    <setup><number name="t">4 - 3.5*$k/$n</number></setup>
+    <point markerSize="4" fixed>(($t^2/15+2)*cos($t), (1.5-$t/12)*sin($t))</point>
+  </repeatForSequence>
+  <polyline name="segs" vertices="$pts" styleNumber="1" fixed/>
+
+  <label anchor="(0.5,-.5)" maskLabel="true" fixed>The approximate arclength is <m>$arclength</m></label>
+</graph>
+</script>
+</div></div>
 </body>
 </html>

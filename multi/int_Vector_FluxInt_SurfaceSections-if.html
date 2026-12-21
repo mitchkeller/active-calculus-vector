@@ -10,20 +10,9 @@
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
-<style>
-@counter-style ptx-marker-1 { system: extends decimal; prefix: ''; suffix: ') '; }
-@counter-style ptx-marker-2 { system: extends decimal; prefix: '('; suffix: ') '; }
-@counter-style ptx-marker-3 { system: extends lower-roman; prefix: ''; suffix: ' '; }
-@counter-style ptx-marker-4 { system: extends lower-roman; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-5 { system: extends lower-roman; prefix: '('; suffix: ') '; }
-@counter-style ptx-marker-6 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-7 { system: extends upper-alpha; prefix: ''; suffix: ' '; }
-@counter-style ptx-marker-8 { system: extends decimal; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-9 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-0 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
-</style>
+<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
 hasWebworkReps: true,
@@ -32,7 +21,7 @@ isReact: false,
 htmlPresentation: false,
 lang: "en-US",
 });
-</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script>sagecell.makeSagecell({
+</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script>sagecell.makeSagecell({
   "inputLocation": ".sage-interact",
   "autoeval": true,
   "hide": [
@@ -92,7 +81,8 @@ lang: "en-US",
 \)</span></div>
 <div style="aspect-ratio: 0.892857142857143;"><pre class="ptx-sagecell sage-interact"><script type="text/x-sage">var('t,s,u,v,z,y,z')
 f=-x^2/2-3*y^3/3
-def asdf3(n):
+@interact
+def _(n=slider(3,10,1,4,label="Number of Sections in Grid")):
   plot1=plot3d(f,(x,-1,1),(y,-1,1),frame=False,opacity=.3)
   stepsize=2/(n)
   for i in range(0,n):
@@ -110,10 +100,7 @@ def asdf3(n):
       cr=(a-fx*stepsize,b-fy*stepsize,stepsize+f_val)
       plot1+=parametric_plot3d((a+t*stepsize,b+s*stepsize,f_val+t*stepsize*fx+s*stepsize*fy),(t,0,1),(s,0,1),color="orange",opacity=.6)
       plot1+=arrow3d(pos,cr,color="#004D40")
-  return plot1
-frames=[asdf3(n) for n in range(3,12)]
-plot123=animate(frames).interactive(delay=100,auto_play=False)
-plot123
+  show(plot1)
 </script></pre></div>
 </body>
 </html>

@@ -48,8 +48,8 @@ lang: "en-US",
 <meta name="twitter:description" content="Active Calculus - Multivariable supports an active learning approach to a course involving multivariable and vector calculus. Every section of Active Calculus - Multivariable offers preview activities designed around preparing users for new topics; multiple activities in each section that can be used either in- or out-of-classtime; interactive WeBWorK exercises; other exercises and tasks that foster students' practice of skills and deeper investigation of conceptual material; opportunities for students to refine their effective communication of geometric and algebraic perspectives. The text makes frequent use of interactive three-dimensional graphics embedded in the text to help students with visualizing. This text is free and open-source, available in HTML, PDF, and print formats (2nd edition will be available by January 2028). Ancillary materials for instructors are also available.">
 <meta property="og:description" content="Active Calculus - Multivariable supports an active learning approach to a course involving multivariable and vector calculus. Every section of Active Calculus - Multivariable offers preview activities designed around preparing users for new topics; multiple activities in each section that can be used either in- or out-of-classtime; interactive WeBWorK exercises; other exercises and tasks that foster students' practice of skills and deeper investigation of conceptual material; opportunities for students to refine their effective communication of geometric and algebraic perspectives. The text makes frequent use of interactive three-dimensional graphics embedded in the text to help students with visualizing. This text is free and open-source, available in HTML, PDF, and print formats (2nd edition will be available by January 2028). Ancillary materials for instructors are also available.">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
-<!--** Runestone components to run locally in reader's browser **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -60,24 +60,13 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
-eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
-eBookConfig.readings = null;
-eBookConfig.activities = null;
-eBookConfig.downloadsEnabled = false;
-eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
-eBookConfig.build_info = "";
-eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.4';
-eBookConfig.jobehost = '';
-eBookConfig.proxyuri_runs = '';
-eBookConfig.proxyuri_files = '';
-eBookConfig.enable_chatcodes =  false;
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/coordinator.js" data-iframe-selector="iframe[data-doenet-coordinate]" data-max-live-viewers="3" data-max-concurrent-boots="2" data-shared-core-workers="true"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="_static/pretext/js/dist/pretext-webwork.js"></script><script src="https://webwork.runestone.academy/webwork2_files/node_modules/iframe-resizer/js/iframeResizer.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/components/prism-core.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/plugins/autoloader/prism-autoloader.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/plugins/line-numbers/prism-line-numbers.min.js" integrity="sha512-dubtf8xMHSQlExGRQ5R7toxHLgSDZ0K7AunqPWHXmJQ8XyVIG19S1T95gBxlAeGOK02P4Da2RTnQz0Za0H0ebQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.26.0/plugins/line-highlight/prism-line-highlight.min.js" integrity="sha512-93uCmm0q+qO5Lb1huDqr7tywS8A2TFA+1/WHvyiWaK6/pvsFl6USnILagntBx8JnVbQH5s3n0vQZY6xNthNfKA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="https://cdn.geogebra.org/apps/deployggb.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -800,7 +789,7 @@ let ggbParams = {
 <div class="para">Consider the double integral</div>
 <div class="displaymath process-math" id="eq_11_9_COV_PA">
 \begin{equation}
-I = \iint_D x^2+y^2 \, dA    \tag{12.9.1}
+I = \iint_D x^2+y^2 \, dA\tag{12.9.1}
 \end{equation}
 </div>
 <div class="para">where <span class="process-math">\(D\)</span> is the upper half of the unit disk (<span class="process-math">\(y \geq 0\)</span>). Remember the polar conversion equations:</div>
@@ -960,7 +949,7 @@ x=\sqrt{st} \quad \text{ and } \quad y =\sqrt{\frac{s}{t}}
 </div>
 <figure class="figure figure-like" id="irreg-region"><div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;">
 <img src="generated/sageplot/img-irreg-region.svg" role="img" class="contained" alt="described in detail following the image" aria-describedby="img-irreg-region-description"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="img-irreg-region-description" style="width: 133.33%; margin-left: -16.67%;">
-<div class="para" id="img-irreg-region-1-1">ADD ALT TEXT TO THIS IMAGE<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-irreg-region-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="img-irreg-region-1-1">The region between the hyperbolas given by <span class="process-math">\(y=\frac{2}{x}\)</span> and <span class="process-math">\(y=\frac{1}{2x}\)</span> and the lines given by <span class="process-math">\(y=2x\)</span> and <span class="process-math">\(y=\frac{x}{2}\)</span> is shaded gray and labeled <span class="process-math">\(D\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-irreg-region-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div></details>
 </div>
@@ -986,7 +975,7 @@ yx=s \quad \text{and} \quad \frac{y}{x}=\frac{1}{t}
 </div> 
 <figure class="figure figure-like" id="st-plane1"><div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;">
 <img src="generated/sageplot/img-st-plane1.svg" role="img" class="contained" alt="described in detail following the image" aria-describedby="img-st-plane1-description"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="img-st-plane1-description" style="width: 133.33%; margin-left: -16.67%;">
-<div class="para" id="img-st-plane1-1-1">ADD ALT TEXT TO THIS IMAGE<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-st-plane1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="img-st-plane1-1-1">A grid with horizontal coordinate labeled <span class="process-math">\(s\)</span> from 0 to 2.5 and vertical coordinate labeled <span class="process-math">\(t\)</span> from 0 to 2.5<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-st-plane1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div></details>
 </div>
@@ -1043,7 +1032,7 @@ yx=s \quad \text{and} \quad \frac{y}{x}=\frac{1}{t}
 <div class="sbspanel sbspanel--top top" style="">
 <figure class="figure figure-like" id="int1Dx"><div class="image-box">
 <img src="generated/sageplot/img-int1Dx.svg" role="img" class="contained" alt="described in detail following the image" aria-describedby="img-int1Dx-description"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="img-int1Dx-description">
-<div class="para" id="img-int1Dx-1-1">ADD ALT TEXT TO THIS IMAGE<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-int1Dx-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="img-int1Dx-1-1">The area below the cubic function <span class="process-math">\(y=2x(x^2+1)^3\)</span> is shaded between the horizontal values 0 and 2.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-int1Dx-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div></details>
 </div>
@@ -1053,7 +1042,7 @@ yx=s \quad \text{and} \quad \frac{y}{x}=\frac{1}{t}
 <div class="sbspanel sbspanel--top top" style="">
 <figure class="figure figure-like" id="int1Du"><div class="image-box">
 <img src="generated/sageplot/img-int1Du.svg" role="img" class="contained" alt="described in detail following the image" aria-describedby="img-int1Du-description"><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="img-int1Du-description">
-<div class="para" id="img-int1Du-1-1">ADD ALT TEXT TO THIS IMAGE<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-int1Du-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="img-int1Du-1-1">The area below the cubic function <span class="process-math">\(y=x^3\)</span> is shaded between the horizontal values 1 and 5.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#img-int1Du-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div></details>
 </div>
@@ -1423,7 +1412,7 @@ x=\sqrt{st} \quad \text{ and } \quad y =\sqrt{\frac{s}{t}}
 </h3>
 <div class="print-links"><a href="?printpreview=A_11_9_5" class="print-link" title="Print preview"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span></a></div>
 <div class="introduction" id="A_11_9_5-1">
-<div class="para" id="A_11_9_5-1-1">Consider the solid <span class="process-math">\(S'\)</span> defined by the inequalities <span class="process-math">\(0 \leq x \leq 2\text{,}\)</span> <span class="process-math">\(\frac{x}{2} \leq y \leq \frac{x}{2}+1\text{,}\)</span> and <span class="process-math">\(0 \leq z \leq 6\text{.}\)</span> Consider the transformation defined by <span class="process-math">\(s = \frac{x}{2}\text{,}\)</span> <span class="process-math">\(t = \frac{x-2y}{2}\text{,}\)</span>  and <span class="process-math">\(u = \frac{z}{3}\text{.}\)</span> Let <span class="process-math">\(f(x,y,x) = x-2y+z\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#A_11_9_5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="A_11_9_5-1-1">Consider the solid <span class="process-math">\(S'\)</span> defined by the inequalities <span class="process-math">\(0 \leq x \leq 2\text{,}\)</span> <span class="process-math">\(\frac{x}{2} \leq y \leq \frac{x}{2}+1\text{,}\)</span> and <span class="process-math">\(0 \leq z \leq 6\text{.}\)</span> Consider the transformation defined by <span class="process-math">\(s = \frac{x}{2}\text{,}\)</span> <span class="process-math">\(t = \frac{x-2y}{2}\text{,}\)</span> and <span class="process-math">\(u = \frac{z}{3}\text{.}\)</span> Let <span class="process-math">\(f(x,y,x) = x-2y+z\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#A_11_9_5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="A_11_9_5-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
@@ -1812,17 +1801,17 @@ x=\sqrt{st} \quad \text{ and } \quad y =\sqrt{\frac{s}{t}}
 <div class="autopermalink" aria-hidden="true" data-description="part 12.9.5.17.a"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-2" title="Copy heading and permalink for part 12.9.5.17.a" aria-label="Copy heading and permalink for part 12.9.5.17.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="S-11-9-Change-of-Variable-9-17-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="S-11-9-Change-of-Variable-9-17-3-1-1">Consider the integral <span class="process-math">\(\iint_{D'} (x+y) \, dA\text{.}\)</span>  Explain why this integral would be difficult to set up as an iterated integral.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="S-11-9-Change-of-Variable-9-17-3-1-1">Consider the integral <span class="process-math">\(\iint_{D'} (x+y) \, dA\text{.}\)</span> Explain why this integral would be difficult to set up as an iterated integral.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="part 12.9.5.17.b"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-3" title="Copy heading and permalink for part 12.9.5.17.b" aria-label="Copy heading and permalink for part 12.9.5.17.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="S-11-9-Change-of-Variable-9-17-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="S-11-9-Change-of-Variable-9-17-4-1-1">Let a change of variables be given by <span class="process-math">\(x = 2u + v\text{,}\)</span> <span class="process-math">\(y = u + 2v\text{.}\)</span>  Using substitution or elimination, solve this system of equations for <span class="process-math">\(u\)</span> and <span class="process-math">\(v\)</span> in terms of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="S-11-9-Change-of-Variable-9-17-4-1-1">Let a change of variables be given by <span class="process-math">\(x = 2u + v\text{,}\)</span> <span class="process-math">\(y = u + 2v\text{.}\)</span> Using substitution or elimination, solve this system of equations for <span class="process-math">\(u\)</span> and <span class="process-math">\(v\)</span> in terms of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="part 12.9.5.17.c"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-4" title="Copy heading and permalink for part 12.9.5.17.c" aria-label="Copy heading and permalink for part 12.9.5.17.c">🔗</a></div>
 </article>
 <article class="task exercise-like" id="S-11-9-Change-of-Variable-9-17-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
-<div class="para" id="S-11-9-Change-of-Variable-9-17-5-1-1">Use your work in (c) to find the pre-image, <span class="process-math">\(D\text{,}\)</span> which lies in the <span class="process-math">\(uv\)</span>-plane, of the originally given region <span class="process-math">\(D'\text{,}\)</span> which lies in the <span class="process-math">\(xy\)</span>-plane.  For instance, what <span class="process-math">\(uv\)</span> point corresponds to <span class="process-math">\((3,3)\)</span> in the <span class="process-math">\(xy\)</span>-plane?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="S-11-9-Change-of-Variable-9-17-5-1-1">Use your work in (c) to find the pre-image, <span class="process-math">\(D\text{,}\)</span> which lies in the <span class="process-math">\(uv\)</span>-plane, of the originally given region <span class="process-math">\(D'\text{,}\)</span> which lies in the <span class="process-math">\(xy\)</span>-plane. For instance, what <span class="process-math">\(uv\)</span> point corresponds to <span class="process-math">\((3,3)\)</span> in the <span class="process-math">\(xy\)</span>-plane?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="part 12.9.5.17.d"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-17-5" title="Copy heading and permalink for part 12.9.5.17.d" aria-label="Copy heading and permalink for part 12.9.5.17.d">🔗</a></div>
 </article>
@@ -1856,7 +1845,7 @@ x(\rho, \theta, \phi) = \rho \sin(\phi) \cos(\theta) \ \ \ \ \ y(\rho, \theta, \
 </div>
 </div>
 <article class="task exercise-like" id="S-11-9-Change-of-Variable-9-19-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="S-11-9-Change-of-Variable-9-19-2-1-1">Set up an iterated integral in rectangular coordinates whose value is the volume of the ellipsoid.  Do so by using symmetry and taking 8 times the volume of the ellipsoid in the first octant where <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\text{,}\)</span> and <span class="process-math">\(z\)</span> are all nonnegative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-19-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="S-11-9-Change-of-Variable-9-19-2-1-1">Set up an iterated integral in rectangular coordinates whose value is the volume of the ellipsoid. Do so by using symmetry and taking 8 times the volume of the ellipsoid in the first octant where <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\text{,}\)</span> and <span class="process-math">\(z\)</span> are all nonnegative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-19-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="part 12.9.5.19.a"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-19-2" title="Copy heading and permalink for part 12.9.5.19.a" aria-label="Copy heading and permalink for part 12.9.5.19.a">🔗</a></div>
 </article>
@@ -1876,7 +1865,7 @@ x(\rho, \theta, \phi) = \rho \sin(\phi) \cos(\theta) \ \ \ \ \ y(\rho, \theta, \
 <div class="autopermalink" aria-hidden="true" data-description="part 12.9.5.19.d"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-19-5" title="Copy heading and permalink for part 12.9.5.19.d" aria-label="Copy heading and permalink for part 12.9.5.19.d">🔗</a></div>
 </article>
 <article class="task exercise-like" id="S-11-9-Change-of-Variable-9-19-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
-<div class="para" id="S-11-9-Change-of-Variable-9-19-6-1-1">Explain why this new integral is better, but is still difficult to evaluate.  What additional change of variables would make the resulting integral easier to evaluate?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-19-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="S-11-9-Change-of-Variable-9-19-6-1-1">Explain why this new integral is better, but is still difficult to evaluate. What additional change of variables would make the resulting integral easier to evaluate?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-19-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="part 12.9.5.19.e"><a tabindex="-1" href="#S-11-9-Change-of-Variable-9-19-6" title="Copy heading and permalink for part 12.9.5.19.e" aria-label="Copy heading and permalink for part 12.9.5.19.e">🔗</a></div>
 </article>
